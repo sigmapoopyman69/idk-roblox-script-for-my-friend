@@ -1,0 +1,16 @@
+-- BindableEvent
+coroutine.wrap(function()
+	while true do
+		game:GetService("CoreGui").RobloxGui.SendNotificationInfo:Fire({
+        Image = "https://www.roblox.com/asset?id=206410289",
+        OnDismiss = function() end,
+        Title = "fuck you chance lol",
+        OnDisplay = function() end,
+        DetailText = "!",
+        Duration = 5,
+        GroupName = "BadgeAwards",
+        Text = ""
+    })
+		wait()
+	end
+end)()
